@@ -1,4 +1,4 @@
-# Medical AI Adversarial Attack Demo 🏥
+# Medical AI Adversarial Attack Demo 
 
 A demonstration of FGSM (Fast Gradient Sign Method) adversarial attacks 
 on medical image classifiers — showing how imperceptible pixel changes 
